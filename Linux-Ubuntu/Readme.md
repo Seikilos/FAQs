@@ -14,3 +14,12 @@ iptables -nvL |cut -f -9|column -t| sed 's/^Chain/\n&/g'|sed '/^Chain/ s/[ \t]\{
 ```
 [Source](https://gist.github.com/Airdawg5571/1a8c49ca5dd97af55ab9)
 (Recommend adding to .bashrc as `ipt`)
+
+
+Tar
+=============================
+Compress
+`tar -czvf archive.tar.gz /path/to/folder`
+
+Extract
+`tar -xzvf archive.tar.gz`
