@@ -23,3 +23,12 @@ Compress
 
 Extract
 `tar -xzvf archive.tar.gz`
+
+
+Curl
+=============================
+Only HEAD request
+`curl -I url`
+
+Skip TLS cert validation
+`curl -k url`
